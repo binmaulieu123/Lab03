@@ -1,0 +1,5 @@
+﻿  cArray.cpp
+C:\Users\Binnguyen\Downloads\25522109_BTTH3\cau4\lab3\cArray.cpp(16,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  main.cpp
+  Generating Code...
+  lab3.vcxproj -> C:\Users\Binnguyen\Downloads\25522109_BTTH3\cau4\x64\Debug\lab3.exe
